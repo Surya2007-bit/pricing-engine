@@ -1,8 +1,3 @@
-"""
-train.py — Downloads the Ames Housing dataset, builds a full preprocessing
-+ Random Forest pipeline, evaluates it, and saves the artefact as model.joblib.
-"""
-
 import pathlib
 import warnings
 import time
